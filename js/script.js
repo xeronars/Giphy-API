@@ -12,3 +12,11 @@ async function getGifs(){
     console.log("Fetched images:", images);
 }
 
+fetchGifBtn.addEventListener("click", async () => {
+  await getGifs();
+  gifContainer.innerHTML = "";
+
+  for (let imgData of images) {
+      gifContainer.innerHTML += `<img src=${IMAGE_URL_GOES_HERE} class = "col-3 mb-3">`;
+  }
+});
