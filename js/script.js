@@ -17,6 +17,6 @@ fetchGifBtn.addEventListener("click", async () => {
   gifContainer.innerHTML = "";
 
   for (let imgData of images) {
-      gifContainer.innerHTML += `<img src=${IMAGE_URL_GOES_HERE} class = "col-3 mb-3">`;
+      gifContainer.innerHTML += `<img src=${imgData.images.original.url} class = "col-3 mb-3">`;
   }
 });
